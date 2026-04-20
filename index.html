@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InboxCRM | Turn Your Gmail into a CRM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="nav-landing">
+        <div class="container flex justify-between items-center">
+            <div class="logo flex items-center gap-2" style="font-weight: 800; font-size: 1.5rem; color: var(--primary);">
+                <i data-lucide="mail"></i> InboxCRM
+            </div>
+            <div class="nav-links flex gap-8 items-center" style="font-weight: 500; color: var(--gray-600);">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#how-it-works" class="nav-link">How it Works</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="dashboard.html" class="btn btn-primary">Try Dashboard <i data-lucide="arrow-right" style="width: 16px;"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container animate-fade">
+            <div style="display: flex; flex-direction: column; align-items: center;">
+                <span class="badge badge-lead" style="margin-bottom: 1rem; padding: 0.5rem 1rem;">Now Powered by AI Intelligence</span>
+                <h1>Turn Your Gmail Inbox Into a <br><span style="color: var(--primary);">Professional CRM</span></h1>
+                <p>Stop losing track of deals in messy threads. InboxCRM automatically extracts leads, organizes contacts, and manages your pipeline—all without leaving your inbox.</p>
+                <div class="flex gap-4">
+                    <a href="dashboard.html" class="btn btn-primary" style="padding: 1rem 2rem; font-size: 1.1rem;">Explore Dashboard</a>
+                    <a href="#how-it-works" class="btn btn-outline" style="padding: 1rem 2rem; font-size: 1.1rem;">See How It Works</a>
+                </div>
+            </div>
+
+            <div class="mockup-container">
+                <img src="https://picsum.photos/seed/crm-dashboard/1200/800" alt="InboxCRM Dashboard Preview" style="border-radius: var(--radius); width: 100%; height: auto;" referrerPolicy="no-referrer">
+            </div>
+        </div>
+    </header>
+
+    <section id="features" style="padding: 6rem 0; background: var(--white);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Everything you need to <span style="color: var(--primary);">Scale</span></h2>
+                <p style="color: var(--gray-600); max-width: 600px; margin: 0 auto;">InboxCRM bridges the gap between your communication and your commercial goals.</p>
+            </div>
+            
+            <div class="grid-cols-4">
+                <div class="card">
+                    <div style="background: var(--primary-light); width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--primary); margin-bottom: 1.5rem;">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <h3 style="margin-bottom: 1rem;">Auto-Extraction</h3>
+                    <p style="color: var(--gray-600); font-size: 0.95rem;">Our AI automatically detects contact info, company names, and intent from incoming emails.</p>
+                </div>
+                <div class="card">
+                    <div style="background: #fef9c3; width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #854d0e; margin-bottom: 1.5rem;">
+                        <i data-lucide="kanban"></i>
+                    </div>
+                    <h3 style="margin-bottom: 1rem;">Pipeline Visuals</h3>
+                    <p style="color: var(--gray-600); font-size: 0.95rem;">Drag and drop leads through stages from 'New Contact' to 'Deal Won' in a clean Kanban board.</p>
+                </div>
+                <div class="card">
+                    <div style="background: #dcfce7; width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #166534; margin-bottom: 1.5rem;">
+                        <i data-lucide="message-square"></i>
+                    </div>
+                    <h3 style="margin-bottom: 1rem;">Smart Tagging</h3>
+                    <p style="color: var(--gray-600); font-size: 0.95rem;">Automatically label interactions as 'Opportunity', 'Support', or 'Partnership' based on context.</p>
+                </div>
+                <div class="card">
+                    <div style="background: #f3e8ff; width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #6b21a8; margin-bottom: 1.5rem;">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3 style="margin-bottom: 1rem;">Privacy First</h3>
+                    <p style="color: var(--gray-600); font-size: 0.95rem;">We only sync what matters. Your private emails stay private with our enterprise-grade security filters.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" style="padding: 6rem 0; background: var(--gray-50);">
+        <div class="container">
+            <div class="grid-cols-2 items-center">
+                <div>
+                    <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">Setup in <span style="background: var(--primary); color: var(--white); padding: 0.2rem 0.6rem; border-radius: 8px;">60 Seconds</span></h2>
+                    <ul class="flex flex-col gap-8">
+                        <li class="flex gap-4">
+                            <div style="min-width: 40px; height: 40px; border-radius: 50%; background: var(--primary); color: white; display: grid; place-items: center; font-weight: bold;">1</div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem;">Connect Gmail</h4>
+                                <p style="color: var(--gray-600);">One-click OAuth integration. We don't store your password, ever.</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <div style="min-width: 40px; height: 40px; border-radius: 50%; background: var(--primary); color: white; display: grid; place-items: center; font-weight: bold;">2</div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem;">AI Discovery</h4>
+                                <p style="color: var(--gray-600);">InboxCRM scans your history to find recurring contacts and active leads automatically.</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <div style="min-width: 40px; height: 40px; border-radius: 50%; background: var(--primary); color: white; display: grid; place-items: center; font-weight: bold;">3</div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem;">Go Live</h4>
+                                <p style="color: var(--gray-600);">New incoming emails show up as "Signals" in your dashboard, ready to be converted into CRM entries.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                   <img src="https://picsum.photos/seed/setup-process/800/600" alt="Setup Process" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-md);" referrerPolicy="no-referrer">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background: var(--gray-900); color: var(--white); padding: 4rem 0 2rem;">
+        <div class="container">
+            <div class="grid-cols-4" style="margin-bottom: 3rem;">
+                <div style="grid-column: span 1;">
+                    <div class="logo flex items-center gap-2" style="font-weight: 800; font-size: 1.5rem; color: var(--white); margin-bottom: 1.5rem;">
+                        <i data-lucide="mail"></i> InboxCRM
+                    </div>
+                    <p style="color: var(--gray-400); font-size: 0.9rem;">Building the future of relationship management inside the tools you already use.</p>
+                </div>
+                <div>
+                    <h4 style="color: var(--white); margin-bottom: 1.5rem;">Product</h4>
+                    <ul class="flex flex-col gap-2" style="color: var(--gray-400); font-size: 0.9rem;">
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="intelligence.html">AI Inbox</a></li>
+                        <li><a href="deals.html">Pipeline</a></li>
+                        <li><a href="tasks.html">Tasks</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: var(--white); margin-bottom: 1.5rem;">Company</h4>
+                    <ul class="flex flex-col gap-2" style="color: var(--gray-400); font-size: 0.9rem;">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: var(--white); margin-bottom: 1.5rem;">Subscribe</h4>
+                    <form class="flex gap-2">
+                        <input type="email" placeholder="Email address" style="background: var(--gray-800); border: 1px solid var(--gray-700); padding: 0.6rem; border-radius: var(--radius-sm); color: white; width: 100%;">
+                        <button type="submit" class="btn btn-primary">Join</button>
+                    </form>
+                </div>
+            </div>
+            <div style="border-top: 1px solid var(--gray-800); padding-top: 2rem; display: flex; justify-content: space-between; align-items: center; color: var(--gray-500); font-size: 0.8rem;">
+                <p>&copy; 2026 InboxCRM. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <a href="#"><i data-lucide="twitter" style="width: 18px;"></i></a>
+                    <a href="#"><i data-lucide="linkedin" style="width: 18px;"></i></a>
+                    <a href="#"><i data-lucide="github" style="width: 18px;"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
+

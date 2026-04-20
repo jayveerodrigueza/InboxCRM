@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | InboxCRM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo flex items-center gap-2" style="font-weight: 800; font-size: 1.25rem; color: var(--primary); margin-bottom: 2.5rem;">
+                <i data-lucide="mail"></i> InboxCRM
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="sidebar-nav-link active">
+                    <i data-lucide="layout-dashboard"></i> Dashboard
+                </a>
+                <a href="intelligence.html" class="sidebar-nav-link">
+                    <i data-lucide="brain-circuit"></i> Inbox Intelligence
+                </a>
+                <a href="contacts.html" class="sidebar-nav-link">
+                    <i data-lucide="users"></i> Contacts
+                </a>
+                <a href="deals.html" class="sidebar-nav-link">
+                    <i data-lucide="kanban"></i> Deals & Pipeline
+                </a>
+                <a href="tasks.html" class="sidebar-nav-link">
+                    <i data-lucide="check-square"></i> Tasks
+                </a>
+                <div style="margin: 2rem 0 1rem; font-size: 0.75rem; font-weight: 700; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.05em; padding-left: 1rem;">
+                    Account
+                </div>
+                <a href="settings.html" class="sidebar-nav-link">
+                    <i data-lucide="settings"></i> Settings
+                </a>
+                <a href="index.html" class="sidebar-nav-link" style="margin-top: auto;">
+                    <i data-lucide="log-out"></i> Logout
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <div class="flex items-center gap-4 flex-1">
+                    <div style="position: relative; flex: 1; max-width: 400px;">
+                        <i data-lucide="search" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 18px; color: var(--gray-400);"></i>
+                        <input type="text" placeholder="Search contacts, deals, or emails..." style="width: 100%; padding: 0.6rem 1rem 0.6rem 2.5rem; border-radius: var(--radius-sm); border: 1px solid var(--gray-200); background: var(--gray-50);">
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="notify-btn" style="position: relative; color: var(--gray-600);">
+                        <i data-lucide="bell"></i>
+                        <span style="position: absolute; top: -2px; right: -2px; background: var(--danger); width: 8px; height: 8px; border-radius: 50%; border: 2px solid var(--white);"></span>
+                    </button>
+                    <div class="flex items-center gap-3" style="padding-left: 1rem; border-left: 1px solid var(--gray-200);">
+                        <div style="text-align: right;">
+                            <div style="font-size: 0.9rem; font-weight: 600;">Alex Rivera</div>
+                            <div style="font-size: 0.75rem; color: var(--gray-500);">Pro Plan</div>
+                        </div>
+                        <img src="https://picsum.photos/seed/alex/40/40" alt="Profile" style="width: 40px; height: 40px; border-radius: 50%;" referrerPolicy="no-referrer">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="animate-fade">
+                <div class="flex justify-between items-center" style="margin-bottom: 2rem;">
+                    <div>
+                        <h2 style="font-size: 1.75rem;">Dashboard Overview</h2>
+                        <p style="color: var(--gray-500);">Welcome back, Alex. Your inbox has 12 new potential leads.</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <button class="btn btn-outline"><i data-lucide="download"></i> Export data</button>
+                        <button class="btn btn-primary"><i data-lucide="plus"></i> New Deal</button>
+                    </div>
+                </div>
+
+                <!-- Metric Cards -->
+                <div class="grid-cols-4" style="margin-bottom: 2rem;">
+                    <div class="card">
+                        <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
+                            <span style="color: var(--gray-500); font-size: 0.9rem; font-weight: 500;">Total Contacts</span>
+                            <div style="color: var(--primary);"><i data-lucide="users" style="width: 20px;"></i></div>
+                        </div>
+                        <div style="font-size: 1.5rem; font-weight: 700;">1,284</div>
+                        <div style="font-size: 0.8rem; color: var(--success); margin-top: 0.5rem;">
+                            <i data-lucide="trending-up" style="width: 14px; vertical-align: middle;"></i> +12% from last month
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
+                            <span style="color: var(--gray-500); font-size: 0.9rem; font-weight: 500;">Active Leads</span>
+                            <div style="color: var(--warning);"><i data-lucide="zap" style="width: 20px;"></i></div>
+                        </div>
+                        <div style="font-size: 1.5rem; font-weight: 700;">43</div>
+                        <div style="font-size: 0.8rem; color: var(--success); margin-top: 0.5rem;">
+                            <i data-lucide="trending-up" style="width: 14px; vertical-align: middle;"></i> +5 new today
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
+                            <span style="color: var(--gray-500); font-size: 0.9rem; font-weight: 500;">Pipeline Value</span>
+                            <div style="color: var(--success);"><i data-lucide="dollar-sign" style="width: 20px;"></i></div>
+                        </div>
+                        <div style="font-size: 1.5rem; font-weight: 700;">$142,500</div>
+                        <div style="font-size: 0.8rem; color: var(--gray-500); margin-top: 0.5rem;">
+                            8 active negotiations
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
+                            <span style="color: var(--gray-500); font-size: 0.9rem; font-weight: 500;">Conversion Rate</span>
+                            <div style="color: var(--secondary);"><i data-lucide="activity" style="width: 20px;"></i></div>
+                        </div>
+                        <div style="font-size: 1.5rem; font-weight: 700;">24.2%</div>
+                        <div style="font-size: 0.8rem; color: var(--danger); margin-top: 0.5rem;">
+                            <i data-lucide="trending-down" style="width: 14px; vertical-align: middle;"></i> -2% from last month
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Grid -->
+                <div class="grid-cols-2">
+                    <!-- Recent Activity -->
+                    <div class="card">
+                        <div class="flex justify-between items-center" style="margin-bottom: 1.5rem;">
+                            <h3 style="font-size: 1.1rem;">Recent Activity</h3>
+                            <a href="#" style="font-size: 0.85rem; color: var(--primary); font-weight: 600;">View all</a>
+                        </div>
+                        <div class="flex flex-col gap-4">
+                            <div class="flex gap-4">
+                                <div style="width: 40px; height: 40px; border-radius: 8px; background: var(--primary-light); color: var(--primary); display: grid; place-items: center;">
+                                    <i data-lucide="mail" style="width: 20px;"></i>
+                                </div>
+                                <div style="flex: 1;">
+                                    <div style="font-size: 0.9rem; font-weight: 600;">New lead extracted from Gmail</div>
+                                    <div style="font-size: 0.8rem; color: var(--gray-500);">Sarah Jenkins (TechFlow) • 12 mins ago</div>
+                                </div>
+                                <span class="badge badge-brand">AI Pick</span>
+                            </div>
+                            <div class="flex gap-4">
+                                <div style="width: 40px; height: 40px; border-radius: 8px; background: #fef3c7; color: #d97706; display: grid; place-items: center;">
+                                    <i data-lucide="check-circle" style="width: 20px;"></i>
+                                </div>
+                                <div style="flex: 1;">
+                                    <div style="font-size: 0.9rem; font-weight: 600;">Task completed: Send proposal</div>
+                                    <div style="font-size: 0.8rem; color: var(--gray-500);">to Blue Ocean Corp • 2 hours ago</div>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div style="width: 40px; height: 40px; border-radius: 8px; background: #dcfce7; color: #16a34a; display: grid; place-items: center;">
+                                    <i data-lucide="credit-card" style="width: 20px;"></i>
+                                </div>
+                                <div style="flex: 1;">
+                                    <div style="font-size: 0.9rem; font-weight: 600;">Deal Won: Enterprise License</div>
+                                    <div style="font-size: 0.8rem; color: var(--gray-500);">CyberSystems ($12,000) • 5 hours ago</div>
+                                </div>
+                                <span class="badge badge-client">Success</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pipeline Overview (Chart Placeholder) -->
+                    <div class="card">
+                        <div class="flex justify-between items-center" style="margin-bottom: 1.5rem;">
+                            <h3 style="font-size: 1.1rem;">Lead Sources</h3>
+                            <div style="font-size: 0.85rem; color: var(--gray-500);">This Quarter</div>
+                        </div>
+                        <div style="height: 200px; display: flex; align-items: flex-end; gap: 1.5rem; padding-bottom: 1.5rem;">
+                            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                                <div style="width: 100%; background: var(--primary); height: 80%; border-radius: 4px 4px 0 0;"></div>
+                                <span style="font-size: 0.75rem; color: var(--gray-500);">Gmail AI</span>
+                            </div>
+                            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                                <div style="width: 100%; background: var(--secondary); height: 45%; border-radius: 4px 4px 0 0;"></div>
+                                <span style="font-size: 0.75rem; color: var(--gray-500);">Referrals</span>
+                            </div>
+                            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                                <div style="width: 100%; background: var(--accent); height: 60%; border-radius: 4px 4px 0 0;"></div>
+                                <span style="font-size: 0.75rem; color: var(--gray-500);">LinkedIn</span>
+                            </div>
+                            <div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                                <div style="width: 100%; background: var(--gray-300); height: 25%; border-radius: 4px 4px 0 0;"></div>
+                                <span style="font-size: 0.75rem; color: var(--gray-500);">Other</span>
+                            </div>
+                        </div>
+                        <div style="border-top: 1px solid var(--gray-100); padding-top: 1rem; display: flex; justify-content: space-around;">
+                            <div style="text-align: center;">
+                                <div style="font-size: 1rem; font-weight: 700;">64%</div>
+                                <div style="font-size: 0.75rem; color: var(--gray-500);">Gmail Conversion</div>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 1rem; font-weight: 700;">$2.4k</div>
+                                <div style="font-size: 0.75rem; color: var(--gray-500);">Avg. Deal Size</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasks | InboxCRM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo flex items-center gap-2" style="font-weight: 800; font-size: 1.25rem; color: var(--primary); margin-bottom: 2.5rem;">
+                <i data-lucide="mail"></i> InboxCRM
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="sidebar-nav-link">
+                    <i data-lucide="layout-dashboard"></i> Dashboard
+                </a>
+                <a href="intelligence.html" class="sidebar-nav-link">
+                    <i data-lucide="brain-circuit"></i> Inbox Intelligence
+                </a>
+                <a href="contacts.html" class="sidebar-nav-link">
+                    <i data-lucide="users"></i> Contacts
+                </a>
+                <a href="deals.html" class="sidebar-nav-link">
+                    <i data-lucide="kanban"></i> Deals & Pipeline
+                </a>
+                <a href="tasks.html" class="sidebar-nav-link active">
+                    <i data-lucide="check-square"></i> Tasks
+                </a>
+                <div style="margin: 2rem 0 1rem; font-size: 0.75rem; font-weight: 700; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.05em; padding-left: 1rem;">
+                    Account
+                </div>
+                <a href="settings.html" class="sidebar-nav-link">
+                    <i data-lucide="settings"></i> Settings
+                </a>
+                <a href="index.html" class="sidebar-nav-link" style="margin-top: auto;">
+                    <i data-lucide="log-out"></i> Logout
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="flex items-center gap-4 flex-1">
+                    <h1 style="font-size: 1.25rem;">Tasks & Reminders</h1>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="btn btn-primary"><i data-lucide="plus"></i> New Task</button>
+                    <div class="flex items-center gap-3" style="padding-left: 1rem; border-left: 1px solid var(--gray-200);">
+                        <img src="https://picsum.photos/seed/alex/40/40" alt="Profile" style="width: 40px; height: 40px; border-radius: 50%;" referrerPolicy="no-referrer">
+                    </div>
+                </div>
+            </header>
+
+            <div class="animate-fade">
+                <div class="grid-cols-2" style="grid-template-columns: 1fr 300px;">
+                    <div class="flex flex-col gap-4">
+                        <div class="card flex justify-between items-center" style="padding: 0.75rem 1.5rem;">
+                            <div class="flex gap-4">
+                                <button class="btn" style="color: var(--primary); font-weight: 700;">Upcoming (12)</button>
+                                <button class="btn" style="color: var(--gray-400);">Overdue (2)</button>
+                                <button class="btn" style="color: var(--gray-400);">Completed</button>
+                            </div>
+                            <button class="btn btn-outline" style="padding: 0.4rem; border-radius: 4px;"><i data-lucide="list-filter" style="width: 16px;"></i></button>
+                        </div>
+
+                        <!-- Task Item 1 -->
+                        <div class="card flex items-start gap-4">
+                            <input type="checkbox" style="width: 20px; height: 20px; margin-top: 0.25rem;">
+                            <div style="flex: 1;">
+                                <div class="flex justify-between items-start">
+                                    <h4 style="font-size: 1rem; margin-bottom: 0.25rem;">Follow up with Sarah from TechFlow</h4>
+                                    <span class="badge" style="background: #fee2e2; color: #991b1b; font-size: 0.65rem;">HIGH PRIORITY</span>
+                                </div>
+                                <p style="font-size: 0.85rem; color: var(--gray-500); margin-bottom: 1rem;">Discuss the Q3 partnership proposal and NDA agreement.</p>
+                                <div class="flex gap-4 items-center">
+                                    <div style="font-size: 0.8rem; color: var(--primary); font-weight: 600; display: flex; align-items: center; gap: 4px;">
+                                        <i data-lucide="calendar" style="width: 14px;"></i> Today, 2:00 PM
+                                    </div>
+                                    <div style="font-size: 0.8rem; color: var(--gray-400); display: flex; align-items: center; gap: 4px;">
+                                        <i data-lucide="link" style="width: 14px;"></i> Associated: Enterprise Deal
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Task Item 2 -->
+                        <div class="card flex items-start gap-4">
+                            <input type="checkbox" style="width: 20px; height: 20px; margin-top: 0.25rem;">
+                            <div style="flex: 1;">
+                                <div class="flex justify-between items-start">
+                                    <h4 style="font-size: 1rem; margin-bottom: 0.25rem;">Review Blue Ocean Logistics Proposal</h4>
+                                    <span class="badge" style="background: #dcfce7; color: #166534; font-size: 0.65rem;">NORMAL</span>
+                                </div>
+                                <p style="font-size: 0.85rem; color: var(--gray-500); margin-bottom: 1rem;">Check the line items for maintenance and licensing fees before the board meeting.</p>
+                                <div class="flex gap-4 items-center">
+                                    <div style="font-size: 0.8rem; color: var(--gray-600); display: flex; align-items: center; gap: 4px;">
+                                        <i data-lucide="calendar" style="width: 14px;"></i> Tomorrow, 10:00 AM
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Task Item 3 (Overdue Example) -->
+                        <div class="card flex items-start gap-4" style="border-left: 4px solid var(--danger);">
+                            <input type="checkbox" style="width: 20px; height: 20px; margin-top: 0.25rem;">
+                            <div style="flex: 1;">
+                                <div class="flex justify-between items-start">
+                                    <h4 style="font-size: 1rem; margin-bottom: 0.25rem;">Update Michael's contact info</h4>
+                                    <span class="badge" style="background: #fef9c3; color: #854d0e; font-size: 0.65rem;">LOW</span>
+                                </div>
+                                <div class="flex gap-4 items-center" style="margin-top: 1rem;">
+                                    <div style="font-size: 0.8rem; color: var(--danger); font-weight: 700; display: flex; align-items: center; gap: 4px;">
+                                        <i data-lucide="alert-triangle" style="width: 14px;"></i> Overdue: 2 days ago
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Task Insights column -->
+                    <div class="flex flex-col gap-6">
+                        <div class="card">
+                            <h3 style="font-size: 1rem; margin-bottom: 1.5rem;">Productivity Scan</h3>
+                            <div style="text-align: center; padding: 1rem 0;">
+                                <div style="position: relative; width: 120px; height: 120px; margin: 0 auto 1.5rem;">
+                                    <svg viewBox="0 0 36 36" style="width: 100%; height: 100%;">
+                                        <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#eee" stroke-width="3" />
+                                        <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="var(--primary)" stroke-width="3" stroke-dasharray="75, 100" />
+                                    </svg>
+                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 1.5rem; font-weight: 800;">75%</div>
+                                </div>
+                                <p style="font-size: 0.85rem; color: var(--gray-600);">You've completed 15 of 20 tasks this week. Keep going!</p>
+                            </div>
+                        </div>
+
+                        <div class="card" style="background: var(--primary); color: white;">
+                             <h3 style="font-size: 1rem; margin-bottom: 1rem; color: white;">AI Task Suggestion</h3>
+                             <p style="font-size: 0.85rem; opacity: 0.9; margin-bottom: 1.5rem;">Based on 3 new emails from Alpha Corp, suggest schedule a discovery call for next Tuesday.</p>
+                             <button class="btn" style="background: white; color: var(--primary); width: 100%; justify-content: center;">Add to schedule</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

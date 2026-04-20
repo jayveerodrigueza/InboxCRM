@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts | InboxCRM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo flex items-center gap-2" style="font-weight: 800; font-size: 1.25rem; color: var(--primary); margin-bottom: 2.5rem;">
+                <i data-lucide="mail"></i> InboxCRM
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="sidebar-nav-link">
+                    <i data-lucide="layout-dashboard"></i> Dashboard
+                </a>
+                <a href="intelligence.html" class="sidebar-nav-link">
+                    <i data-lucide="brain-circuit"></i> Inbox Intelligence
+                </a>
+                <a href="contacts.html" class="sidebar-nav-link active">
+                    <i data-lucide="users"></i> Contacts
+                </a>
+                <a href="deals.html" class="sidebar-nav-link">
+                    <i data-lucide="kanban"></i> Deals & Pipeline
+                </a>
+                <a href="tasks.html" class="sidebar-nav-link">
+                    <i data-lucide="check-square"></i> Tasks
+                </a>
+                <div style="margin: 2rem 0 1rem; font-size: 0.75rem; font-weight: 700; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.05em; padding-left: 1rem;">
+                    Account
+                </div>
+                <a href="settings.html" class="sidebar-nav-link">
+                    <i data-lucide="settings"></i> Settings
+                </a>
+                <a href="index.html" class="sidebar-nav-link" style="margin-top: auto;">
+                    <i data-lucide="log-out"></i> Logout
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="flex items-center gap-4 flex-1">
+                    <h1 style="font-size: 1.25rem;">Contacts</h1>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div style="position: relative; width: 300px;">
+                        <i data-lucide="search" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 18px; color: var(--gray-400);"></i>
+                        <input type="text" placeholder="Filter contacts..." style="width: 100%; padding: 0.6rem 1rem 0.6rem 2.5rem; border-radius: var(--radius-sm); border: 1px solid var(--gray-200); background: var(--gray-50);">
+                    </div>
+                    <button class="btn btn-primary"><i data-lucide="user-plus"></i> Add Contact</button>
+                    <div class="flex items-center gap-3" style="padding-left: 1rem; border-left: 1px solid var(--gray-200);">
+                        <img src="https://picsum.photos/seed/alex/40/40" alt="Profile" style="width: 40px; height: 40px; border-radius: 50%;" referrerPolicy="no-referrer">
+                    </div>
+                </div>
+            </header>
+
+            <div class="animate-fade">
+                <!-- Filters Bar -->
+                <div class="card flex justify-between items-center" style="margin-bottom: 2rem; padding: 1rem;">
+                    <div class="flex gap-2">
+                        <button class="btn btn-outline" style="font-size: 0.85rem; padding: 0.4rem 0.8rem;">All Contacts (240)</button>
+                        <button class="btn btn-outline" style="font-size: 0.85rem; padding: 0.4rem 0.8rem;">Leads (12)</button>
+                        <button class="btn btn-outline" style="font-size: 0.85rem; padding: 0.4rem 0.8rem;">Clients (45)</button>
+                        <button class="btn btn-outline" style="font-size: 0.85rem; padding: 0.4rem 0.8rem;">Partners (8)</button>
+                    </div>
+                    <div class="flex gap-4 items-center">
+                        <span style="font-size: 0.85rem; color: var(--gray-500);">Sorted by Last Interaction</span>
+                        <button class="btn btn-outline" style="padding: 0.4rem; border-radius: 4px;"><i data-lucide="filter" style="width: 16px;"></i></button>
+                    </div>
+                </div>
+
+                <!-- Contacts Table -->
+                <div class="card" style="padding: 0; overflow: hidden;">
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th style="width: 40px; padding-right: 0;"><input type="checkbox"></th>
+                                    <th>Contact Name</th>
+                                    <th>Status</th>
+                                    <th>Company</th>
+                                    <th>Tags</th>
+                                    <th>Last Interaction</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>
+                                        <div class="flex items-center gap-3">
+                                            <img src="https://picsum.photos/seed/sarah/32/32" style="border-radius: 50%; width: 32px; height: 32px;" alt="" referrerPolicy="no-referrer">
+                                            <div>
+                                                <div style="font-weight: 600; font-size: 0.9rem;"><a href="profile.html">Sarah Jenkins</a></div>
+                                                <div style="font-size: 0.75rem; color: var(--gray-500);">sarah@techflow.ai</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-lead">Lead</span></td>
+                                    <td>TechFlow AI</td>
+                                    <td>
+                                        <div class="flex gap-1">
+                                            <span style="background: var(--gray-100); color: var(--gray-600); font-size: 0.7rem; padding: 0.1rem 0.4rem; border-radius: 4px;">SaaS</span>
+                                            <span style="background: var(--gray-100); color: var(--gray-600); font-size: 0.7rem; padding: 0.1rem 0.4rem; border-radius: 4px;">Series A</span>
+                                        </div>
+                                    </td>
+                                    <td style="font-size: 0.85rem; color: var(--gray-600);">12 minutes ago</td>
+                                    <td>
+                                        <button style="color: var(--gray-400);"><i data-lucide="more-horizontal" style="width: 18px;"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>
+                                        <div class="flex items-center gap-3">
+                                            <img src="https://picsum.photos/seed/michael/32/32" style="border-radius: 50%; width: 32px; height: 32px;" alt="" referrerPolicy="no-referrer">
+                                            <div>
+                                                <div style="font-weight: 600; font-size: 0.9rem;">Michael Chen</div>
+                                                <div style="font-size: 0.75rem; color: var(--gray-500);">m.chen@cybersys.com</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-client">Client</span></td>
+                                    <td>CyberSystems</td>
+                                    <td>
+                                        <div class="flex gap-1">
+                                            <span style="background: var(--gray-100); color: var(--gray-600); font-size: 0.7rem; padding: 0.1rem 0.4rem; border-radius: 4px;">Enterprise</span>
+                                        </div>
+                                    </td>
+                                    <td style="font-size: 0.85rem; color: var(--gray-600);">5 hours ago</td>
+                                    <td>
+                                        <button style="color: var(--gray-400);"><i data-lucide="more-horizontal" style="width: 18px;"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>
+                                        <div class="flex items-center gap-3">
+                                            <img src="https://picsum.photos/seed/elena/32/32" style="border-radius: 50%; width: 32px; height: 32px;" alt="" referrerPolicy="no-referrer">
+                                            <div>
+                                                <div style="font-weight: 600; font-size: 0.9rem;">Elena Rodriguez</div>
+                                                <div style="font-size: 0.75rem; color: var(--gray-500);">elena@blueocean.corp</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-partner">Partner</span></td>
+                                    <td>Blue Ocean Corp</td>
+                                    <td>
+                                        <div class="flex gap-1">
+                                            <span style="background: var(--gray-100); color: var(--gray-600); font-size: 0.7rem; padding: 0.1rem 0.4rem; border-radius: 4px;">Logistics</span>
+                                        </div>
+                                    </td>
+                                    <td style="font-size: 0.85rem; color: var(--gray-600);">Yesterday, 4:12 PM</td>
+                                    <td>
+                                        <button style="color: var(--gray-400);"><i data-lucide="more-horizontal" style="width: 18px;"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>
+                                        <div class="flex items-center gap-3">
+                                            <div style="width: 32px; height: 32px; border-radius: 50%; background: var(--primary); color: white; display: grid; place-items: center; font-weight: bold; font-size: 0.8rem;">DG</div>
+                                            <div>
+                                                <div style="font-weight: 600; font-size: 0.9rem;">David Goggins</div>
+                                                <div style="font-size: 0.75rem; color: var(--gray-500);">david@stayhard.com</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-lead">Lead</span></td>
+                                    <td>Stay Hard Inc.</td>
+                                    <td>
+                                        <div class="flex gap-1">
+                                            <span style="background: var(--gray-100); color: var(--gray-600); font-size: 0.7rem; padding: 0.1rem 0.4rem; border-radius: 4px;">Coaching</span>
+                                        </div>
+                                    </td>
+                                    <td style="font-size: 0.85rem; color: var(--gray-600);">3 days ago</td>
+                                    <td>
+                                        <button style="color: var(--gray-400);"><i data-lucide="more-horizontal" style="width: 18px;"></i></button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="flex justify-between items-center" style="margin-top: 1.5rem;">
+                    <div style="font-size: 0.85rem; color: var(--gray-500);">Showing 1-10 of 240 contacts</div>
+                    <div class="flex gap-2">
+                        <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Previous</button>
+                        <button class="btn btn-outline active" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; background: var(--primary-light); color: var(--primary);">1</button>
+                        <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">2</button>
+                        <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">3</button>
+                        <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Next</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

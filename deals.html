@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pipeline | InboxCRM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .kanban-board {
+            display: flex;
+            gap: 1.5rem;
+            overflow-x: auto;
+            padding-bottom: 2rem;
+            min-height: calc(100vh - 200px);
+        }
+        .kanban-column {
+            min-width: 300px;
+            max-width: 300px;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .kanban-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 0.25rem;
+            margin-bottom: 0.5rem;
+        }
+        .kanban-title {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--gray-700);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .kanban-count {
+            font-size: 0.75rem;
+            background: var(--gray-200);
+            padding: 0.1rem 0.5rem;
+            border-radius: 9999px;
+            color: var(--gray-600);
+        }
+        .deal-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 1rem;
+            border: 1px solid var(--gray-200);
+            box-shadow: var(--shadow-sm);
+            cursor: grab;
+            transition: var(--transition);
+        }
+        .deal-card:hover {
+            box-shadow: var(--shadow);
+            border-color: var(--primary-light);
+        }
+        .deal-value {
+            font-weight: 700;
+            font-size: 1rem;
+            margin: 0.75rem 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo flex items-center gap-2" style="font-weight: 800; font-size: 1.25rem; color: var(--primary); margin-bottom: 2.5rem;">
+                <i data-lucide="mail"></i> InboxCRM
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="sidebar-nav-link">
+                    <i data-lucide="layout-dashboard"></i> Dashboard
+                </a>
+                <a href="intelligence.html" class="sidebar-nav-link">
+                    <i data-lucide="brain-circuit"></i> Inbox Intelligence
+                </a>
+                <a href="contacts.html" class="sidebar-nav-link">
+                    <i data-lucide="users"></i> Contacts
+                </a>
+                <a href="deals.html" class="sidebar-nav-link active">
+                    <i data-lucide="kanban"></i> Deals & Pipeline
+                </a>
+                <a href="tasks.html" class="sidebar-nav-link">
+                    <i data-lucide="check-square"></i> Tasks
+                </a>
+                <div style="margin: 2rem 0 1rem; font-size: 0.75rem; font-weight: 700; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.05em; padding-left: 1rem;">
+                    Account
+                </div>
+                <a href="settings.html" class="sidebar-nav-link">
+                    <i data-lucide="settings"></i> Settings
+                </a>
+                <a href="index.html" class="sidebar-nav-link" style="margin-top: auto;">
+                    <i data-lucide="log-out"></i> Logout
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="flex items-center gap-4 flex-1">
+                    <h1 style="font-size: 1.25rem;">Pipeline Board</h1>
+                    <div class="badge badge-client">$142,500 Total Value</div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="flex" style="background: var(--gray-100); padding: 0.25rem; border-radius: var(--radius-sm);">
+                        <button class="btn" style="padding: 0.4rem 0.8rem; background: var(--white); box-shadow: var(--shadow-sm); border-radius: 4px; font-size: 0.8rem;">Board</button>
+                        <button class="btn" style="padding: 0.4rem 0.8rem; font-size: 0.8rem; color: var(--gray-500);">List</button>
+                    </div>
+                    <button class="btn btn-primary"><i data-lucide="plus"></i> New Deal</button>
+                    <div class="flex items-center gap-3" style="padding-left: 1rem; border-left: 1px solid var(--gray-200);">
+                        <img src="https://picsum.photos/seed/alex/40/40" alt="Profile" style="width: 40px; height: 40px; border-radius: 50%;" referrerPolicy="no-referrer">
+                    </div>
+                </div>
+            </header>
+
+            <div class="animate-fade">
+                <div class="kanban-board">
+                    <!-- Column: New Lead -->
+                    <div class="kanban-column">
+                        <div class="kanban-header">
+                            <div class="kanban-title"><span class="status-dot" style="background: var(--gray-400);"></span> New Lead</div>
+                            <span class="kanban-count">4</span>
+                        </div>
+                        <div class="deal-card">
+                            <div class="flex justify-between items-start">
+                                <span style="font-size: 0.75rem; color: var(--gray-500);">TechFlow AI</span>
+                                <i data-lucide="more-vertical" style="width: 14px; color: var(--gray-300);"></i>
+                            </div>
+                            <div style="font-weight: 600; margin-top: 0.5rem;"><a href="profile.html">Enterprise License</a></div>
+                            <div class="deal-value">$12,000</div>
+                            <div class="flex justify-between items-center" style="margin-top: 1rem;">
+                                <div class="flex -space-x-2">
+                                    <img src="https://picsum.photos/seed/sarah/20/20" style="border-radius: 50%; border: 2px solid white; width: 24px; height: 24px;" alt="" referrerPolicy="no-referrer">
+                                </div>
+                                <div style="font-size: 0.7rem; color: var(--gray-400); display: flex; align-items: center; gap: 4px;">
+                                    <i data-lucide="calendar" style="width: 12px;"></i> Jul 24
+                                </div>
+                            </div>
+                        </div>
+                        <div class="deal-card">
+                            <div class="flex justify-between items-start">
+                                <span style="font-size: 0.75rem; color: var(--gray-500);">Alpha Corp</span>
+                                <i data-lucide="more-vertical" style="width: 14px; color: var(--gray-300);"></i>
+                            </div>
+                            <div style="font-weight: 600; margin-top: 0.5rem;">Custom Integration</div>
+                            <div class="deal-value">$4,500</div>
+                            <div class="flex justify-between items-center" style="margin-top: 1rem;">
+                                <div class="flex">
+                                    <img src="https://picsum.photos/seed/alex/20/20" style="border-radius: 50%; border: 2px solid white; width: 24px; height: 24px;" alt="" referrerPolicy="no-referrer">
+                                </div>
+                                <div style="font-size: 0.7rem; color: var(--gray-400); display: flex; align-items: center; gap: 4px;">
+                                    <i data-lucide="calendar" style="width: 12px;"></i> Jul 22
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column: Contacted -->
+                    <div class="kanban-column">
+                        <div class="kanban-header">
+                            <div class="kanban-title"><span class="status-dot" style="background: var(--info);"></span> Contacted</div>
+                            <span class="kanban-count">2</span>
+                        </div>
+                        <div class="deal-card">
+                            <div class="flex justify-between items-start">
+                                <span style="font-size: 0.75rem; color: var(--gray-500);">Stay Hard Inc.</span>
+                                <i data-lucide="more-vertical" style="width: 14px; color: var(--gray-300);"></i>
+                            </div>
+                            <div style="font-weight: 600; margin-top: 0.5rem;">Coaching Dashboard</div>
+                            <div class="deal-value">$32,000</div>
+                            <div class="flex justify-between items-center" style="margin-top: 1rem;">
+                                <div class="flex -space-x-2">
+                                    <img src="https://picsum.photos/seed/david/20/20" style="border-radius: 50%; border: 2px solid white; width: 24px; height: 24px;" alt="" referrerPolicy="no-referrer">
+                                </div>
+                                <div style="font-size: 0.7rem; color: #ef4444; font-weight: 700; display: flex; align-items: center; gap: 4px;">
+                                    <i data-lucide="alert-circle" style="width: 12px;"></i> Overdue
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column: Negotiation -->
+                    <div class="kanban-column">
+                        <div class="kanban-header">
+                            <div class="kanban-title"><span class="status-dot" style="background: var(--warning);"></span> Negotiation</div>
+                            <span class="kanban-count">1</span>
+                        </div>
+                        <div class="deal-card" style="border-top: 3px solid var(--warning);">
+                            <div class="flex justify-between items-start">
+                                <span style="font-size: 0.75rem; color: var(--gray-500);">Blue Ocean Corp</span>
+                                <i data-lucide="more-vertical" style="width: 14px; color: var(--gray-300);"></i>
+                            </div>
+                            <div style="font-weight: 600; margin-top: 0.5rem;">Logistics Suite</div>
+                            <div class="deal-value">$75,000</div>
+                            <div class="flex justify-between items-center" style="margin-top: 1rem;">
+                                <div class="flex">
+                                    <img src="https://picsum.photos/seed/elena/20/20" style="border-radius: 50%; border: 2px solid white; width: 24px; height: 24px;" alt="" referrerPolicy="no-referrer">
+                                </div>
+                                <div style="font-size: 0.7rem; color: var(--success); font-weight: 700; display: flex; align-items: center; gap: 4px;">
+                                    <i data-lucide="check-circle" style="width: 12px;"></i> Proposal Sent
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column: Won -->
+                    <div class="kanban-column">
+                        <div class="kanban-header">
+                            <div class="kanban-title"><span class="status-dot" style="background: var(--success);"></span> Won</div>
+                            <span class="kanban-count">3</span>
+                        </div>
+                        <div class="deal-card" style="opacity: 0.8; background: #f0fdf4;">
+                            <div class="flex justify-between items-start">
+                                <span style="font-size: 0.75rem; color: #166534;">CyberSystems</span>
+                            </div>
+                            <div style="font-weight: 600; margin-top: 0.5rem;">Annual Partnership</div>
+                            <div class="deal-value" style="color: #166534;">$19,000</div>
+                            <div class="flex justify-between items-center" style="margin-top: 1rem;">
+                                <div class="flex">
+                                    <span class="badge" style="background: #166534; color: white; font-size: 0.6rem;">CLOSED</span>
+                                </div>
+                                <div style="font-size: 0.7rem; color: var(--gray-400);">Jun 30</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

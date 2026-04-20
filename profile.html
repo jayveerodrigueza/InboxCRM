@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Profile | InboxCRM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo flex items-center gap-2" style="font-weight: 800; font-size: 1.25rem; color: var(--primary); margin-bottom: 2.5rem;">
+                <i data-lucide="mail"></i> InboxCRM
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="sidebar-nav-link">
+                    <i data-lucide="layout-dashboard"></i> Dashboard
+                </a>
+                <a href="intelligence.html" class="sidebar-nav-link">
+                    <i data-lucide="brain-circuit"></i> Inbox Intelligence
+                </a>
+                <a href="contacts.html" class="sidebar-nav-link active">
+                    <i data-lucide="users"></i> Contacts
+                </a>
+                <a href="deals.html" class="sidebar-nav-link">
+                    <i data-lucide="kanban"></i> Deals & Pipeline
+                </a>
+                <a href="tasks.html" class="sidebar-nav-link">
+                    <i data-lucide="check-square"></i> Tasks
+                </a>
+                <div style="margin: 2rem 0 1rem; font-size: 0.75rem; font-weight: 700; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.05em; padding-left: 1rem;">
+                    Account
+                </div>
+                <a href="settings.html" class="sidebar-nav-link">
+                    <i data-lucide="settings"></i> Settings
+                </a>
+                <a href="index.html" class="sidebar-nav-link" style="margin-top: auto;">
+                    <i data-lucide="log-out"></i> Logout
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="flex items-center gap-4 flex-1">
+                    <a href="contacts.html" style="color: var(--gray-400);"><i data-lucide="arrow-left" style="width: 20px;"></i></a>
+                    <h1 style="font-size: 1.25rem;">Contact Profile</h1>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="btn btn-outline">Edit</button>
+                    <button class="btn btn-primary">Action <i data-lucide="chevron-down"></i></button>
+                    <div class="flex items-center gap-3" style="padding-left: 1rem; border-left: 1px solid var(--gray-200);">
+                        <img src="https://picsum.photos/seed/alex/40/40" alt="Profile" style="width: 40px; height: 40px; border-radius: 50%;" referrerPolicy="no-referrer">
+                    </div>
+                </div>
+            </header>
+
+            <div class="animate-fade">
+                <!-- Profile Header -->
+                <div class="card" style="margin-bottom: 2rem;">
+                    <div class="flex items-start gap-8">
+                        <img src="https://picsum.photos/seed/sarah/120/120" style="border-radius: var(--radius-lg); width: 120px; height: 120px; object-fit: cover;" alt="Sarah Jenkins" referrerPolicy="no-referrer">
+                        <div style="flex: 1;">
+                            <div class="flex justify-between items-center" style="margin-bottom: 0.5rem;">
+                                <h1 style="font-size: 2rem;">Sarah Jenkins</h1>
+                                <span class="badge badge-lead" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Lead</span>
+                            </div>
+                            <p style="font-size: 1.1rem; color: var(--gray-600); margin-bottom: 1.5rem;">Head of Partnerships at <span style="font-weight: 700; color: var(--gray-900);">TechFlow AI</span></p>
+                            <div class="flex gap-4">
+                                <div class="flex items-center gap-2" style="font-size: 0.9rem; color: var(--gray-500);">
+                                    <i data-lucide="mail" style="width: 16px;"></i> sarah@techflow.ai
+                                </div>
+                                <div class="flex items-center gap-2" style="font-size: 0.9rem; color: var(--gray-500);">
+                                    <i data-lucide="phone" style="width: 16px;"></i> +1 (555) 012-3456
+                                </div>
+                                <div class="flex items-center gap-2" style="font-size: 0.9rem; color: var(--gray-500);">
+                                    <i data-lucide="map-pin" style="width: 16px;"></i> San Francisco, CA
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid-cols-2" style="grid-template-columns: 2fr 1fr;">
+                    <!-- History & Timeline -->
+                    <div class="flex flex-col gap-6">
+                        <div class="card">
+                            <div class="flex justify-between items-center" style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--gray-100); padding-bottom: 1rem;">
+                                <div class="flex gap-4">
+                                    <button class="btn" style="color: var(--primary); border-bottom: 2px solid var(--primary); border-radius: 0; padding-bottom: 1rem; margin-bottom: -1.1rem;">Activity History</button>
+                                    <button class="btn" style="color: var(--gray-400); padding-bottom: 1rem;">Email Threads</button>
+                                    <button class="btn" style="color: var(--gray-400); padding-bottom: 1rem;">Notes</button>
+                                </div>
+                                <button class="btn btn-outline" style="font-size: 0.8rem;"><i data-lucide="plus"></i> New Note</button>
+                            </div>
+
+                            <div class="flex flex-col gap-8" style="padding-left: 1rem; border-left: 2px solid var(--gray-100); margin-left: 0.5rem; position: relative;">
+                                <!-- Timeline Item 1 -->
+                                <div style="position: relative;">
+                                    <div style="position: absolute; left: -1.5rem; top: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--primary); border: 3px solid white;"></div>
+                                    <div style="font-size: 0.8rem; color: var(--gray-400); margin-bottom: 0.25rem;">TODAY, 10:45 AM</div>
+                                    <div style="font-weight: 600; margin-bottom: 0.5rem;">Email Received: Partnership Proposal Follow-up</div>
+                                    <p style="background: var(--gray-50); padding: 0.75rem; border-radius: var(--radius-sm); font-size: 0.9rem; color: var(--gray-600);">
+                                        "Hi Alex, just checking in on the proposal I sent yesterday. We're eager to get started."
+                                    </p>
+                                </div>
+                                <!-- Timeline Item 2 -->
+                                <div style="position: relative;">
+                                    <div style="position: absolute; left: -1.5rem; top: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--success); border: 3px solid white;"></div>
+                                    <div style="font-size: 0.8rem; color: var(--gray-400); margin-bottom: 0.25rem;">YESTERDAY, 2:30 PM</div>
+                                    <div style="font-weight: 600; margin-bottom: 0.5rem;">Email Sent: Proposal - TechFlow AI x InboxCRM</div>
+                                    <p style="font-size: 0.9rem; color: var(--gray-600);">Sent detailed Q3 partnership deck and initial pricing tiers.</p>
+                                </div>
+                                <!-- Timeline Item 3 -->
+                                <div style="position: relative;">
+                                    <div style="position: absolute; left: -1.5rem; top: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--gray-300); border: 3px solid white;"></div>
+                                    <div style="font-size: 0.8rem; color: var(--gray-400); margin-bottom: 0.25rem;">JUL 20, 2026</div>
+                                    <div style="font-weight: 600; margin-bottom: 0.5rem;">Lead Extracted from Gmail</div>
+                                    <p style="font-size: 0.9rem; color: var(--gray-600);">AI detected high commercial intent from initial contact email.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Side Info Panels -->
+                    <div class="flex flex-col gap-6">
+                        <div class="card">
+                            <h3 style="font-size: 1rem; margin-bottom: 1.25rem;">Active Deal</h3>
+                            <div style="background: var(--primary-light); padding: 1rem; border-radius: var(--radius); border: 1px solid var(--primary-light);">
+                                <div style="font-weight: 700; color: var(--primary); margin-bottom: 0.25rem;">Enterprise License</div>
+                                <div style="font-size: 1.25rem; font-weight: 800; margin-bottom: 1rem;">$12,000</div>
+                                <div class="flex justify-between items-center">
+                                    <span class="badge" style="background: var(--warning); color: #854d0e; font-size: 0.7rem;">NEGOTIATION</span>
+                                    <a href="deals.html" style="font-size: 0.8rem; font-weight: 600; color: var(--primary);">Go to Board</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <h3 style="font-size: 1rem; margin-bottom: 1.25rem;">Tasks & Follow-ups</h3>
+                            <div class="flex flex-col gap-4">
+                                <label class="flex items-center gap-3">
+                                    <input type="checkbox" style="width: 18px; height: 18px;">
+                                    <div style="font-size: 0.9rem;">Review their API docs</div>
+                                </label>
+                                <label class="flex items-center gap-3">
+                                    <input type="checkbox" style="width: 18px; height: 18px;">
+                                    <div style="font-size: 0.9rem;">Send NDA agreement</div>
+                                </label>
+                            </div>
+                            <button class="btn btn-outline" style="width: 100%; margin-top: 1.5rem; font-size: 0.8rem;"><i data-lucide="plus"></i> Add Task</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

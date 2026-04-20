@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | InboxCRM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Dark Theme Variables */
+        [data-theme="dark"] {
+            --gray-50: #0f172a;
+            --gray-100: #1e293b;
+            --gray-200: #334155;
+            --gray-300: #475569;
+            --gray-400: #94a3b8;
+            --gray-500: #cbd5e1;
+            --gray-600: #e2e8f0;
+            --gray-700: #f1f5f9;
+            --gray-800: #f8fafc;
+            --gray-900: #ffffff;
+            --white: #1e293b;
+            --primary-light: rgba(37, 99, 235, 0.1);
+        }
+        
+        .settings-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        .settings-nav-item {
+            padding: 0.75rem 1rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--gray-600);
+        }
+        .settings-nav-item.active {
+            background: var(--primary-light);
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo flex items-center gap-2" style="font-weight: 800; font-size: 1.25rem; color: var(--primary); margin-bottom: 2.5rem;">
+                <i data-lucide="mail"></i> InboxCRM
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="sidebar-nav-link">
+                    <i data-lucide="layout-dashboard"></i> Dashboard
+                </a>
+                <a href="intelligence.html" class="sidebar-nav-link">
+                    <i data-lucide="brain-circuit"></i> Inbox Intelligence
+                </a>
+                <a href="contacts.html" class="sidebar-nav-link">
+                    <i data-lucide="users"></i> Contacts
+                </a>
+                <a href="deals.html" class="sidebar-nav-link">
+                    <i data-lucide="kanban"></i> Deals & Pipeline
+                </a>
+                <a href="tasks.html" class="sidebar-nav-link">
+                    <i data-lucide="check-square"></i> Tasks
+                </a>
+                <div style="margin: 2rem 0 1rem; font-size: 0.75rem; font-weight: 700; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.05em; padding-left: 1rem;">
+                    Account
+                </div>
+                <a href="settings.html" class="sidebar-nav-link active">
+                    <i data-lucide="settings"></i> Settings
+                </a>
+                <a href="index.html" class="sidebar-nav-link" style="margin-top: auto;">
+                    <i data-lucide="log-out"></i> Logout
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="flex items-center gap-4 flex-1">
+                    <h1 style="font-size: 1.25rem;">Settings</h1>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="theme-toggle btn btn-outline" style="padding: 0.5rem;"><i data-lucide="sun" id="theme-icon"></i></button>
+                    <div class="flex items-center gap-3" style="padding-left: 1rem; border-left: 1px solid var(--gray-200);">
+                        <img src="https://picsum.photos/seed/alex/40/40" alt="Profile" style="width: 40px; height: 40px; border-radius: 50%;" referrerPolicy="no-referrer">
+                    </div>
+                </div>
+            </header>
+
+            <div class="animate-fade">
+                <div class="grid-cols-2" style="grid-template-columns: 240px 1fr; gap: 3rem;">
+                    <nav class="settings-nav">
+                        <a href="#" class="settings-nav-item active">General</a>
+                        <a href="#" class="settings-nav-item">Integrations</a>
+                        <a href="#" class="settings-nav-item">Automations</a>
+                        <a href="#" class="settings-nav-item">Team Members</a>
+                        <a href="#" class="settings-nav-item">Billing & Subscription</a>
+                        <a href="#" class="settings-nav-item">Notifications</a>
+                        <a href="#" class="settings-nav-item">Privacy & Safety</a>
+                    </nav>
+
+                    <div class="flex flex-col gap-8">
+                        <!-- Integrations Card -->
+                        <div>
+                            <h3 style="font-size: 1.25rem; margin-bottom: 1.5rem;">Connected Apps</h3>
+                            <div class="flex flex-col gap-4">
+                                <div class="card flex justify-between items-center">
+                                    <div class="flex items-center gap-4">
+                                        <div style="background: #f1f5f9; width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center;">
+                                            <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" style="width: 32px;" alt="Gmail" referrerPolicy="no-referrer">
+                                        </div>
+                                        <div>
+                                            <div style="font-weight: 600;">Gmail</div>
+                                            <div style="font-size: 0.85rem; color: var(--gray-500);">Connected as alex.rivera@gmail.com</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-4">
+                                        <span class="badge badge-brand">CONNECTED</span>
+                                        <button class="btn btn-outline" style="color: var(--danger); border-color: transparent;">Disconnect</button>
+                                    </div>
+                                </div>
+                                <div class="card flex justify-between items-center">
+                                    <div class="flex items-center gap-4">
+                                        <div style="background: #f1f5f9; width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center;">
+                                            <i data-lucide="slack" style="color: #4A154B;"></i>
+                                        </div>
+                                        <div>
+                                            <div style="font-weight: 600;">Slack</div>
+                                            <div style="font-size: 0.85rem; color: var(--gray-500);">Not connected</div>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-outline">Connect</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sync Preferences -->
+                        <div>
+                            <h3 style="font-size: 1.25rem; margin-bottom: 1.5rem;">Sync & Automation</h3>
+                            <div class="card flex flex-col gap-6">
+                                <div class="flex justify-between items-center">
+                                    <div>
+                                        <div style="font-weight: 600;">Auto-Extraction</div>
+                                        <div style="font-size: 0.85rem; color: var(--gray-500);">Automatically extract leads from new incoming emails.</div>
+                                    </div>
+                                    <div style="position: relative; width: 40px; height: 20px; background: var(--primary); border-radius: 20px;">
+                                        <div style="position: absolute; right: 2px; top: 2px; width: 16px; height: 16px; background: white; border-radius: 50%;"></div>
+                                    </div>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <div>
+                                        <div style="font-weight: 600;">Sentiment Analysis</div>
+                                        <div style="font-size: 0.85rem; color: var(--gray-500);">Analyze email tone to prioritize urgent opportunities.</div>
+                                    </div>
+                                    <div style="position: relative; width: 40px; height: 20px; background: var(--primary); border-radius: 20px;">
+                                        <div style="position: absolute; right: 2px; top: 2px; width: 16px; height: 16px; background: white; border-radius: 50%;"></div>
+                                    </div>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <div>
+                                        <div style="font-weight: 600;">Sync History (Last 30 Days)</div>
+                                        <div style="font-size: 0.85rem; color: var(--gray-500);">Scan historical emails on first connect.</div>
+                                    </div>
+                                    <div style="position: relative; width: 40px; height: 20px; background: var(--gray-300); border-radius: 20px;">
+                                        <div style="position: absolute; left: 2px; top: 2px; width: 16px; height: 16px; background: white; border-radius: 50%;"></div>
+                                    </div>
+                                </div>
+                                <div style="border-top: 1px solid var(--gray-100); padding-top: 1.5rem;">
+                                    <button class="btn btn-primary">Save Preferences</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        
+        // Specific toggle icon logic for this page
+        const tbtn = document.querySelector('.theme-toggle');
+        const icon = document.getElementById('theme-icon');
+        if (tbtn && icon) {
+            tbtn.addEventListener('click', () => {
+                const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+                icon.setAttribute('data-lucide', isDark ? 'moon' : 'sun');
+                lucide.createIcons();
+            });
+        }
+    </script>
+</body>
+</html>
